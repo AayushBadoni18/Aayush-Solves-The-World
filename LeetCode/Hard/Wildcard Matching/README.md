@@ -7,8 +7,8 @@
 | **Language** | cpp |
 | **Solved On** | January 1, 2027 |
 | **Link** | [View Problem](https://leetcode.com/problems/wildcard-matching/) |
-| **Runtime** | 2 ms |
-| **Memory** | 9.9 MB |
+| **Runtime** | 0 ms |
+| **Memory** | 9.7 MB |
 
 ## Problem Description
 
